@@ -2,6 +2,7 @@ import java.util.Arrays;
 
 public class Main {
     public static void main(String[] args) {
+
         // Задание 1
         System.out.println("Задание 1");
         int[] inputArray1 = {1100,1200, 1300, 4000,4050};
