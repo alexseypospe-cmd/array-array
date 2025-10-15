@@ -2,41 +2,9 @@ import java.util.Arrays;
 
 public class Main {
     public static void main(String[] args) {
-
-        int[] goOne = {21, 22, 29, 24, 25, 26, 27};
-        int[] goTwo = {21, 22, 29, 24, 25, 26, 27};
-        for (int i = 0; i < goTwo.length; i++) {
-            //System.out.println(goTwo[i]);
-        }
-        boolean arraysAreEqual = true;
-        arraysAreEqual = goOne.length == goTwo.length;
-        if (arraysAreEqual) {
-            for (int i = 0; i < goOne.length; i++) {
-                if (goOne[i] != goTwo[i]) {
-                    arraysAreEqual = false;
-                }
-            }
-        }
-        if (arraysAreEqual) {
-            System.out.println("одинаковые");
-        } else {
-            System.out.println("разные");
-        }
-        int maxGoOne = -1;
-        for (final int current : goOne) {
-            if (current > maxGoOne) {
-                maxGoOne = current;
-
-            }
-        }
-        System.out.println(maxGoOne);
-        for (int i = 0; i < goOne.length - 1 && goOne[i + 1] != 0; i++) {
-            System.out.println(goOne[i + 1] - goOne[i]);
-
-        }
         // Задание 1
         System.out.println("Задание 1");
-        int[] inputArray1 = {10, 20, 30, 40, 50};
+        int[] inputArray1 = {1100,1200, 1300, 4000,4050};
         int sum = 0;
         int max = inputArray1[0];
         int min = inputArray1[0];
@@ -60,7 +28,7 @@ public class Main {
 
         //Задание 2
         System.out.println("Задание 2");
-        float[]inputArray2 = {10,20,30,40,50};
+        float[]inputArray2 = {10600,12000,3000,14080,10550};
         float[] outputArray2 = new float[inputArray2.length];
         int index = 0;
         for (float value : inputArray2) {
@@ -75,7 +43,7 @@ public class Main {
 
         // Задание 3
         System.out.println("Задание 3");
-        int[] inputArray3 ={100,20000,30000,40000,50000};
+        int[] inputArray3 = {100,20000,300,40000,50000};
         boolean[] outputArray3 = new boolean[inputArray3.length];
         int indexBoolean = 0;
         for (int bonus : inputArray3) {
