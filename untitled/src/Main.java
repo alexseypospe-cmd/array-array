@@ -3,37 +3,6 @@ import java.util.Arrays;
 public class Main {
     public static void main(String[] args) {
 
-        int[] goOne = {21, 22, 29, 24, 25, 26, 27};
-        int[] goTwo = {21, 22, 29, 24, 25, 26, 27};
-        for (int i = 0; i < goTwo.length; i++) {
-            //System.out.println(goTwo[i]);
-        }
-        boolean arraysAreEqual = true;
-        arraysAreEqual = goOne.length == goTwo.length;
-        if (arraysAreEqual) {
-            for (int i = 0; i < goOne.length; i++) {
-                if (goOne[i] != goTwo[i]) {
-                    arraysAreEqual = false;
-                }
-            }
-        }
-        if (arraysAreEqual) {
-            System.out.println("одинаковые");
-        } else {
-            System.out.println("разные");
-        }
-        int maxGoOne = -1;
-        for (final int current : goOne) {
-            if (current > maxGoOne) {
-                maxGoOne = current;
-
-            }
-        }
-        System.out.println(maxGoOne);
-        for (int i = 0; i < goOne.length - 1 && goOne[i + 1] != 0; i++) {
-            System.out.println(goOne[i + 1] - goOne[i]);
-
-        }
         // Задание 1
         System.out.println("Задание 1");
         int[] inputArray1 = {10, 20, 30, 40, 50};
@@ -87,8 +56,8 @@ public class Main {
 
         //Задание 4
         System.out.println("Задание 4");
-        int[] inputArray4 = {10_000, -4, 30_000, 40_000, 50_000};
-        boolean[] outputArray4 = new boolean[inputArray4.length];
+        int[] inputArray4 = {-10_000, 200, 30_000, 400, 50_000};
+        boolean[] outputArray4 = new boolean[1];
         boolean hasNoOverdue = true;
         for (int balance : inputArray4) {
             if (balance < 0) {
@@ -96,26 +65,23 @@ public class Main {
                 break;
             }
         }
-        for (int i = 0; i < inputArray4.length; i++) {
-            outputArray4[i] = (inputArray4[i] > 0);
-        }
+        outputArray4[0] = hasNoOverdue;
         System.out.println(Arrays.toString(inputArray4));
-        System.out.println(hasNoOverdue);
-        //System.out.println(Arrays.toString(outputArray4));
+        System.out.println(Arrays.toString(outputArray4));
 
         // Задание 5
         System.out.println("Задание 5");
         int[] inputArray5 = {100, -700, 900, 3000, -300};
-        int outputArray5 = 0;
+        int[] outputArray5 = new int[1];
+        int namba = 0;
         for (int profit : inputArray5) {
             if (profit > 0) {
-                outputArray5++;
+                namba++;
             }
         }
-        for (int profit : inputArray5) {
-        }
+        outputArray5[0] = namba;
         System.out.println(Arrays.toString(inputArray5));
-        System.out.println(outputArray5);
+        System.out.println(Arrays.toString(outputArray5));
 
     }
 
